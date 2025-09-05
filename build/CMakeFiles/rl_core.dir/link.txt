@@ -1,0 +1,2 @@
+/usr/bin/ar qc librl_core.a  CMakeFiles/rl_core.dir/src/gridworld.cpp.o CMakeFiles/rl_core.dir/src/value_iteration.cpp.o
+/usr/bin/ranlib librl_core.a
